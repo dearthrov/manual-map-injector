@@ -1,0 +1,10 @@
+﻿  injector.cpp
+C:\Users\dethr\OneDrive\Desktop\Simple-Manual-Map-Injector-master\Manual Map Injector\injector.cpp(122,29): warning C4097: требуется параметр директивы pragma: "restore" или "off"
+C:\Users\dethr\OneDrive\Desktop\Simple-Manual-Map-Injector-master\Manual Map Injector\injector.cpp(160,18): warning C4996: '_wfopen': This function or variable may be unsafe. Consider using _wfopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\dethr\OneDrive\Desktop\Simple-Manual-Map-Injector-master\Manual Map Injector\injector.cpp(323,15): warning C4996: '_wfopen': This function or variable may be unsafe. Consider using _wfopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  Создание кода
+  4 of 190 functions ( 2.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    2 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  Manual Map Injector.vcxproj -> C:\Users\dethr\OneDrive\Desktop\Simple-Manual-Map-Injector-master\x64\Release\Injector-x64.exe
